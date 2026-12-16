@@ -11,8 +11,7 @@ arrival time** at each checkpoint, scores every checkpoint with the risk
 rules below, recommends the best route, and shows everything on a map with a
 **0–48 hour weather heatmap** along the trip corridor.
 
-![Screenshot placeholder](docs/screenshot.png)
-<!-- TODO: replace with a real screenshot before submitting -->
+![Weather-Aware Truck Routing — Chicago to St. Louis, 3 routes with weather heatmap](docs/screenshot.png)
 
 ## Quick start (Docker)
 
